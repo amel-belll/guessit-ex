@@ -277,7 +277,7 @@ function layout(title, body) {
   <body>
     <nav class="navbar navbar-dark mb-4" style="background-color: var(--accent);">
       <div class="container">
-        <a class="navbar-brand" href="/">🎯 Guess It</a>
+        <a class="navbar-brand" href="/">🎯 Guess It, deployed with Git</a>
       </div>
     </nav>
     <main class="container pb-5" style="max-width: 720px;">
